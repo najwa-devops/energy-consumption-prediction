@@ -1,0 +1,4 @@
+Modèle,R² (test),MAE (test),MAPE (test),Diff R² (train-test)
+Random Forest,0.435,1.838 kWh,48.5%,0.345
+XGBoost,0.466,1.769 kWh,46.4%,0.309
+Neural Network,-189.391,18.320 kWh,495.0%,131.646
